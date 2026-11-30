@@ -13,8 +13,12 @@ Gem::Specification.new do |s|
   s.email       = ['josh@officeluv.com', 'eleni@officeluv.com']
 
   s.required_ruby_version = '>= 2.4'
+  s.add_dependency('logger')
   s.add_dependency('ox', '~> 2.13')
 
+  s.add_development_dependency('base64')
+  s.add_development_dependency('benchmark')
+  s.add_development_dependency('ostruct')
   s.add_development_dependency('pry', '~> 0.12')
   s.add_development_dependency('rake', '~> 13.0')
   s.add_development_dependency('rspec', '~> 3.9')
