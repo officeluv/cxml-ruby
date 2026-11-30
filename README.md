@@ -69,7 +69,7 @@ Or install it yourself as:
 
 ```rb
 CXML.configure do |config|
-  # Set this to false to log intead of raise exception on unknown elements
+  # Set this to false to log instead of raise exception on unknown elements
   # defaults to true, raises CXML::UnknownAttributeError
   config.raise_unknown_elements = true
 
@@ -95,4 +95,4 @@ rspec
 
 ## Documentation
 
-Procotol specifications could be found here [http://xml.cxml.org/current/cXMLUsersGuide.pdf](http://xml.cxml.org/current/cXMLUsersGuide.pdf)
+Protocol specifications could be found here [http://xml.cxml.org/current/cXMLUsersGuide.pdf](http://xml.cxml.org/current/cXMLUsersGuide.pdf)
